@@ -1,0 +1,32 @@
+# Dependencies
+/node_modules
+/vendor
+
+# Environment and secrets
+.env
+.env.backup
+.env.production
+env.txt
+/auth.json
+/storage/*.key
+
+# Build output and runtime files
+/public/build
+/public/hot
+/public/storage
+/public/fonts-manifest.dev.json
+/storage/pail
+/.phpunit.cache
+.phpunit.result.cache
+_ide_helper.php
+.phpactor.json
+
+# Local tooling
+Homestead.json
+Homestead.yaml
+/.codex
+/.cursor/
+/.idea
+/.nova
+/.vscode
+/.zed

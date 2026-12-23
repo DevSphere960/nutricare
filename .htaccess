@@ -1,0 +1,6 @@
+# Used only if the subdomain's document root is this folder instead of /public.
+# It sends every request to /public, so .env, storage and vendor stay unreachable.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
